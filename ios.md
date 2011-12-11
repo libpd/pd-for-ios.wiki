@@ -16,7 +16,9 @@ In order to set up Pd for iOS, open a shell, go to the directory where you want 
 * drag the libpd.xcodeproj file from the Finder into your project (drop it in the Project Navigator pane on the left)
 * go to project settings by clicking on your project's blue icon, then select the main target of your app under "Targets"
 * under "Build Phases", then "Target Dependencies", click the plus icon and add libpd
-* under "Build Phases", then "Link Binary With Libraries", click the plus icon to choose the frameworks/libraries we need to add.  Add libpd.a and AudioToolbox.framework.
+* under "Build Phases", then "Link Binary With Libraries", click the
+* plus icon to choose the frameworks/libraries we need to add.  Add
+ libpd-ios.a, AVFoundation.framework, and AudioToolbox.framework.
 * under "Build Settings", find the entry "User Header Search Paths". Add a recursive entry for your base libpd directory (most likely pd-for-ios/libpd).
 
 That's it. You should then be able to #import "PdAudioController.h" and instantiate it as an object within your App Delegate or anywhere else in your project.
