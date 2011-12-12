@@ -42,7 +42,7 @@ For example, to use the C-language external lrshift~ with an iOS app. Add `lrshi
 	- (BOOL)application:(UIApplication *)application 
 		didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
 		pdAudioController = [[PdAudioController alloc] init];
-		[pdAudioController configureWithSampleRate:44100
+		[pdAudioController configurePlaybackWithSampleRate:44100
 			 numberOutputChannels:2 inputEnabled:YES
                          mixingEnabled:NO];
 		lrshift_tilde_setup();
