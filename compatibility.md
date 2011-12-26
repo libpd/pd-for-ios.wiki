@@ -8,5 +8,7 @@
  * WaveTables: working correctly. Audio pauses momentarily on screen rotation.
 * iPad 1 iOS 5.1
  * All sample apps work at 22050Hz and 44100Hz
+* iPhone (iOS 4.3 & 5.0.1)
+ * setting inputEnabled to YES on audioController setup causes audio to output from the (much quieter) earpiece speaker.
 * Document your experiences here!
 
