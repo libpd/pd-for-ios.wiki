@@ -47,3 +47,10 @@ For example, to use the C-language external lrshift~ with an iOS app. Add `lrshi
 		lrshift_tilde_setup();
 		...
 	}
+
+## Maintaining a folder hierarchy for pd abstractions
+
+Sometimes it is favorable to keep abstractions within a folder heirarchy, like `[experimental/coolsynth]`. In order for this the patches must live in a folder relative to your main pd patches on the device, which means within the app resources bundle. To do this, you must make sure the option "Create folder references for any added folders" is checked when copying the files into your xcode project - I do it by dragging the entire folder in (note it is blue, not yellow like the rest).
+
+This is exemplified in the [WaveTables](https://github.com/libpd/pd-for-ios/tree/master/WaveTables) sample: Note the folder layout for pd patches in Resources directory: helper patches for both synths are placed in the Resources/util folder in order to demonstrate how to maintain a folder heirarchy within your pd patches (as you may very well be doing
+for standard pd).
