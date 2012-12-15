@@ -4,7 +4,7 @@
 
 These steps will show you how to set up a new Xcode project with libpd.
 
-In order to set up Pd for iOS, open a shell, go to the directory where you want to put your Android projects, and perform the following steps:
+In order to set up Pd for iOS, open a shell, go to the directory where you want to put your iOS Xcode projects, and perform the following steps:
 
         git clone git://github.com/libpd/pd-for-ios.git
         cd pd-for-ios
